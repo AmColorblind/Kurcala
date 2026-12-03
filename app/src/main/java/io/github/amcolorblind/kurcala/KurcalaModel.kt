@@ -99,7 +99,9 @@ class KurcalaModel(uygulama: Application) : AndroidViewModel(uygulama) {
     }
 
     fun ozetAc(fikirId: String) {
-        if (ekran !is Ekran.OzetGor) yigin = yigin + Ekran.OzetGor(fikirId)
+        // Yığında özet zaten varsa ona dönülür; geri tuşu aynı ekranları tekrar tekrar gezmez.
+        val i = yigin.indexOfFirst { it is Ekran.OzetGor }
+        yigin = if (i >= 0) yigin.take(i + 1) else yigin + Ekran.OzetGor(fikirId)
     }
 
     fun sonrakiSoru() = kaydir(1)

@@ -16,7 +16,6 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ActivityScenario
-import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.After
@@ -47,7 +46,6 @@ class UygulamaTest {
 
     private fun fikirGir() {
         kural.onNodeWithTag("fikirGirisi").performTextInput("Kafe açmak istiyorum")
-        Espresso.closeSoftKeyboard()
         kural.onNodeWithTag("girisIzgarasi").performScrollToNode(hasTestTag("basla"))
         kural.onNodeWithTag("basla").performClick()
     }
@@ -81,6 +79,16 @@ class UygulamaTest {
         goruntu("4-ozet")
         kural.onNodeWithTag("ozetListesi").performScrollToNode(hasText("✓ Cevapların (1)"))
         kural.onNodeWithTag("ozetListesi").performScrollToNode(hasText("Hesapladım"))
+    }
+
+    @Test fun ozettenSoruyaGidipDonunceYiginBirikmez() {
+        fikirGir()
+        kural.onNodeWithTag("ozetDugmesi").performClick()
+        kural.onNodeWithTag("ozetListesi").performScrollToNode(hasText("💰 Para: 5 soru", substring = true))
+        kural.onNodeWithText("💰 Para: 5 soru", substring = true).performClick()
+        kural.onNodeWithTag("ozetDugmesi").performClick()
+        kural.onNodeWithContentDescription("Geri").performClick()
+        kural.onNodeWithText("Bir konu seç").assertIsDisplayed()
     }
 
     @Test fun fikirKapatipAcincaDurur() {
