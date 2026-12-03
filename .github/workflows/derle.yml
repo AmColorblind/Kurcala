@@ -42,7 +42,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
-          script: gradle --no-daemon connectedDebugAndroidTest > emulator.log 2>&1 || { tail -80 emulator.log; exit 1; }
+          script: gradle --no-daemon connectedDebugAndroidTest > emulator.log 2>&1 || { echo ODAK-BILGISI; adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp"; adb logcat -d | grep -E "ANR in |Application Not Responding" | head -15; echo ODAK-SONU; tail -80 emulator.log; exit 1; }
       - name: Hata özeti
         if: failure()
         run: |
