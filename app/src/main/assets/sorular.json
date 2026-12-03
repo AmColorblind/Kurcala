@@ -1,0 +1,68 @@
+{
+  "basliklar": [
+    {"id": "amac", "ad": "Amaç", "simge": "🎯", "sorular": [
+      {"id": "amac1", "metin": "Bunu en çok neden yapmak istiyorsun?", "secenekler": ["Para kazanmak", "Bir sorunu çözmek", "Hevesim, merakım", "Mecburiyet"]},
+      {"id": "amac1a", "metin": "Ayda en az ne kadar kazandırırsa değer dersin?", "secenekler": ["Rakamım hazır", "Kabaca bir fikrim var"], "eger": {"soru": "amac1", "cevap": ["Para kazanmak"]}},
+      {"id": "amac1b", "metin": "Bu sorunu yaşayan başka kimlerle konuştun?", "secenekler": ["Birkaç kişiyle", "Bir kişiyle", "Kimseyle"], "eger": {"soru": "amac1", "cevap": ["Bir sorunu çözmek"]}},
+      {"id": "amac2", "metin": "Bu iş bittiğinde başarılı olduğunu nasıl anlayacaksın?", "secenekler": ["Ölçülebilir bir hedefim var", "Genel bir hissim var"]},
+      {"id": "amac3", "metin": "Aynı sonuca daha kolay bir yoldan ulaşılabilir mi?", "secenekler": ["Araştırdım, yok", "Olabilir", "Bakmadım"]},
+      {"id": "amac4", "metin": "Benzerini yapan birini inceledin mi?", "secenekler": ["Evet, inceledim", "Gördüm ama incelemedim", "Hayır"]},
+      {"id": "amac5", "metin": "Senin yaptığını farklı kılan ne olacak?", "secenekler": ["Fiyat", "Kalite", "Yer ya da kolaylık", "Yeni bir şey"]}
+    ]},
+    {"id": "kisi", "ad": "Kimin için", "simge": "👥", "sorular": [
+      {"id": "kisi1", "metin": "Bunu en çok kim kullanacak?", "secenekler": ["Yalnız ben", "Ailem ve tanıdıklar", "Belli bir grup", "Herkes"]},
+      {"id": "kisi1a", "metin": "\"Herkes\" çok geniş. İlk ulaşacağın grup hangisi? Nota yaz.", "secenekler": ["Belirledim", "Henüz seçmedim"], "eger": {"soru": "kisi1", "cevap": ["Herkes"]}},
+      {"id": "kisi2", "metin": "Bu kişiler gerçekten istediklerini sana söyledi mi?", "secenekler": ["Evet", "Birkaçı", "Sormadım"]},
+      {"id": "kisi3", "metin": "Senden haberleri nasıl olacak?", "secenekler": ["Tanıdık çevresi", "Sosyal medya", "Reklam", "Bulunduğum yerden"]},
+      {"id": "kisi4", "metin": "Kim karşı çıkabilir ya da rahatsız olabilir?", "secenekler": ["Kimse", "Ailem", "Komşular ya da rakipler", "İşyerim"]},
+      {"id": "kisi5", "metin": "Engeli olan, yaşlı ya da dili farklı biri de rahat kullanabilir mi?", "secenekler": ["Düşündüm, evet", "Kısmen", "Düşünmedim", "Gerekli değil"]}
+    ]},
+    {"id": "para", "ad": "Para", "simge": "💰", "sorular": [
+      {"id": "para1", "metin": "Başlamak için toplam ne kadar gerekiyor?", "secenekler": ["Hesapladım", "Kabaca biliyorum", "Neredeyse bedava"]},
+      {"id": "para2", "metin": "Bu parayı nereden bulacaksın?", "secenekler": ["Birikimim", "Borç ya da kredi", "Ortak", "Para gerekmiyor"]},
+      {"id": "para2a", "metin": "İş tutmazsa borcu nasıl ödeyeceksin?", "secenekler": ["Maaşımdan", "Bir şey satarak", "Planım yok"], "eger": {"soru": "para2", "cevap": ["Borç ya da kredi"]}},
+      {"id": "para2b", "metin": "Ortakla pay, görev ve ayrılma şartları yazılı mı?", "secenekler": ["Yazılı", "Sözlü anlaştık", "Konuşmadık"], "eger": {"soru": "para2", "cevap": ["Ortak"]}},
+      {"id": "para3", "metin": "Her ay tekrar edecek giderler neler?", "secenekler": ["Listeledim", "Bir kısmını biliyorum", "Gider olmayacak"]},
+      {"id": "para4", "metin": "Beklenmedik masraf için kenarda ne var?", "secenekler": ["3 aydan fazlasını karşılar", "1-3 ay", "Hiç yok"]},
+      {"id": "para5", "metin": "En fazla ne kadar kaybetmeyi göze alıyorsun?", "secenekler": ["Sınırım belli", "Belirlemedim"]}
+    ]},
+    {"id": "zaman", "ad": "Zaman", "simge": "⏳", "sorular": [
+      {"id": "zaman1", "metin": "Haftada bu işe kaç saat ayırabilirsin?", "secenekler": ["5 saatten az", "5-15 saat", "15-40 saat", "Tam zamanlı"]},
+      {"id": "zaman2", "metin": "İlk sonucu ne zaman görmek istiyorsun?", "secenekler": ["1 ay içinde", "3 ay içinde", "1 yıl içinde", "Tarih yok"]},
+      {"id": "zaman3", "metin": "Mevcut işin ve uyku düzenin buna izin veriyor mu?", "secenekler": ["Evet", "Zorlanırım", "Hesaba katmadım"]},
+      {"id": "zaman4", "metin": "Başkasını beklemen gereken işler var mı?", "secenekler": ["Yok", "Var, süresini biliyorum", "Var, süresi belirsiz"]},
+      {"id": "zaman5", "metin": "Süre iki katına çıkarsa ne olur?", "secenekler": ["Sorun olmaz", "Param yetmez", "Vazgeçerim"]}
+    ]},
+    {"id": "izin", "ad": "İzin ve kurallar", "simge": "📜", "sorular": [
+      {"id": "izin1", "metin": "Resmi izin, kayıt ya da ruhsat gerekiyor mu?", "secenekler": ["Gerekmiyor, doğruladım", "Gerekiyor", "Sanırım gerekmiyor"]},
+      {"id": "izin1a", "metin": "Hangi kurumdan, ne kadar sürede ve kaça alınacağını öğrendin mi?", "secenekler": ["Öğrendim", "Kısmen", "Hayır"], "eger": {"soru": "izin1", "cevap": ["Gerekiyor"]}},
+      {"id": "izin2", "metin": "Vergi tarafını biliyor musun?", "secenekler": ["Biliyorum", "Uzmana soracağım", "Bilmem gerekmiyor"]},
+      {"id": "izin3", "metin": "İsim, görsel ya da fikir başkasının hakkına giriyor olabilir mi?", "secenekler": ["Kontrol ettim", "Kontrol etmedim"]},
+      {"id": "izin4", "metin": "Başkalarının kişisel bilgisini toplayacak mısın?", "secenekler": ["Hayır", "Evet, az", "Evet, çok"]},
+      {"id": "izin5", "metin": "İşyeri sözleşmen ya da oturduğun yerin kuralları engel oluyor mu?", "secenekler": ["Engel yok, baktım", "Olabilir", "Bakmadım"]}
+    ]},
+    {"id": "gerek", "ad": "Gerekenler", "simge": "🧰", "sorular": [
+      {"id": "gerek1", "metin": "Hangi araç, malzeme ya da yer gerekiyor?", "secenekler": ["Listem hazır", "Bir kısmı belli", "Henüz belli değil"]},
+      {"id": "gerek2", "metin": "Bilmediğin hangi beceriyi öğrenmen gerekecek?", "secenekler": ["Hiçbiri", "Kendim öğrenirim", "Yardım almam lazım"]},
+      {"id": "gerek2a", "metin": "Yardım edecek kişi belli mi?", "secenekler": ["Belli ve kabul etti", "Aklımda biri var", "Yok"], "eger": {"soru": "gerek2", "cevap": ["Yardım almam lazım"]}},
+      {"id": "gerek3", "metin": "Malzeme ya da hizmeti nereden alacaksın?", "secenekler": ["Yakından", "Yurt dışından", "Araştırmadım"]},
+      {"id": "gerek4", "metin": "Elektrik, su, internet, ulaşım gibi altyapı yeterli mi?", "secenekler": ["Yeterli", "Eksik var", "Kontrol etmedim"]},
+      {"id": "gerek5", "metin": "Elinde zaten olan ve işe yarayacak ne var?", "secenekler": ["Çok şey var", "Birkaç şey", "Sıfırdan başlıyorum"]}
+    ]},
+    {"id": "risk", "ad": "Riskler", "simge": "⚠️", "sorular": [
+      {"id": "risk1", "metin": "Bu işi en kolay ne bozar? Nota yaz.", "secenekler": ["Para", "Zaman", "İnsanlar", "Teknik sorun"]},
+      {"id": "risk2", "metin": "Sen hastalanır ya da uzakta olursan iş yürür mü?", "secenekler": ["Yürür", "Bir süre", "Durur"]},
+      {"id": "risk3", "metin": "Biri zarar görebilir mi (güvenlik, sağlık, mal)?", "secenekler": ["Hayır", "Küçük ihtimal", "Evet, önlem gerek"]},
+      {"id": "risk3a", "metin": "Bu zarar için önlemin ya da sigortan var mı?", "secenekler": ["Var", "Planlıyorum", "Yok"], "eger": {"soru": "risk3", "cevap": ["Evet, önlem gerek"]}},
+      {"id": "risk4", "metin": "Hangi durumda vazgeçeceğine karar verdin mi?", "secenekler": ["Evet, sınırım var", "Hayır"]},
+      {"id": "risk5", "metin": "Kayıtların, dosyaların kaybolursa yedeği var mı?", "secenekler": ["Var", "Yok", "Kayıt tutmayacağım"]}
+    ]},
+    {"id": "adim", "ad": "İlk adım", "simge": "🚀", "sorular": [
+      {"id": "adim1", "metin": "Bu hafta yapabileceğin en küçük adım ne? Nota yaz.", "secenekler": ["Araştırma", "Birine danışma", "Küçük deneme", "Hesap çıkarma"]},
+      {"id": "adim2", "metin": "Büyük harcamadan önce fikri nasıl deneyeceksin?", "secenekler": ["Küçük bir denemeyle", "İnsanlara sorarak", "Denemeden başlayacağım"]},
+      {"id": "adim3", "metin": "İlk adım için tarih verdin mi?", "secenekler": ["Evet", "Hayır"]},
+      {"id": "adim4", "metin": "Fikrini kime anlatıp dürüst yorum alacaksın?", "secenekler": ["Kişi belli", "Düşüneceğim", "Kimseye anlatmayacağım"]},
+      {"id": "adim5", "metin": "İlerlemeyi ne zaman tekrar gözden geçireceksin?", "secenekler": ["1 hafta sonra", "1 ay sonra", "Belirlemedim"]}
+    ]}
+  ]
+}
